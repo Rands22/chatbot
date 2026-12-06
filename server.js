@@ -18,4 +18,3 @@ app.use('/api/v1/chat', chatRoutes)
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`);
 });
-

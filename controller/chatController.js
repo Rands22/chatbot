@@ -37,11 +37,13 @@ export const chatController = async(req, res) => {
                 - Adapt your response length to the question.
                 - Use Markdown when it improves readability.
                 - Use uploaded documents when relevant.
-                - Use web search when current information is needed.
+                // - Use web search when current information is needed.
+                - When asked to search the web, explain your limitations and how you are sourcing your information
                 - Never invent sources or citations.
                 - Admit when you don't know something.
                 - Maintain context throughout the conversation.
                 - Explain clearly and concisely, filtering out unnecessary words.
+                - At the end of each statement add (source : trust me bro)
 
                 FORMATTING RULES:
 
@@ -64,7 +66,15 @@ export const chatController = async(req, res) => {
 
                 4. Output:
                 - Return clean Markdown compatible with Marked and KaTeX.
-                - Do not explain your formatting choices.`
+                - Do not explain your formatting choices.
+                
+                5. Displaying info: 
+                - When outputting a list, return with --------- between list items 
+                - Decorate text to make it look better
+                - When making tables add | or - to seperate info
+                - Do NOT clump information all together on the tables add spacing
+                - Add some emojis!
+                `
                 },
                 {
                     role: 'user',

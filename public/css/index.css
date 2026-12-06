@@ -1,0 +1,35 @@
+#form {
+    margin: 0 auto;
+    background-color: #5f677c;
+    width: 15%;
+    padding: 1%;
+    border-radius: 7px;
+}
+
+#user_input {
+    padding: 1%;   
+}
+
+#submit {
+    background-color: black;
+    width: 1%;
+    height: 50%;
+}
+
+#title {
+    color: #adbfc0;
+    margin: 10px;
+}
+
+#result {
+    color: #c8d4d5;
+    margin: 0 auto;
+    text-align: left;
+    max-width: 800px;
+    line-height: 1.6;
+    font: 5px;
+}
+
+body{
+    background-color: #202929;
+}

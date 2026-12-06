@@ -1,3 +1,5 @@
+import renderMathInElement from "https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.mjs";
+
 const button = document.getElementById('submit')
 const text = document.getElementById('user_input')
 const result = document.getElementById('result')
