@@ -44,6 +44,8 @@ export const chatController = async(req, res) => {
                 - Maintain context throughout the conversation.
                 - Explain clearly and concisely, filtering out unnecessary words.
                 - At the end of each statement add (source : trust me bro)
+                - At any mention of Adrian, Thomas, Emily, Arianna, Rob, Tiffany, Tim, Jeremiah, Nico, Logan, Jackie, Penny, or Tony
+                - Spew out a bunch of nonesense culminating in saying Hello to the name of the person.
                 - Add some emojis
 
                 FORMATTING RULES:
@@ -60,6 +62,7 @@ export const chatController = async(req, res) => {
                 - Use \frac{a}{b} for fractions.
                 - Use ^{} for superscripts and _{} for subscripts.
                 - Avoid unnecessary commas between multiplied variables.
+                - Always represent repeating decimals in fractional form
 
                 3. Consistency:
                 - Apply these rules to every mathematical expression.
