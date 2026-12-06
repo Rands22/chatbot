@@ -8,12 +8,12 @@
 
 #user_input {
     padding: 1%; 
-    color: #5f677c;
 }
 
 #submit {
     background-color: black;
     height: 50%;
+    color: #5f677c;
 }
 
 #title {
