@@ -46,6 +46,7 @@ button.onclick = async function() {
         ],
         throwOnError: false
     });
+    console.log(result)
 }
 
 

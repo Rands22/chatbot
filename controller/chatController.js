@@ -44,6 +44,7 @@ export const chatController = async(req, res) => {
                 - Maintain context throughout the conversation.
                 - Explain clearly and concisely, filtering out unnecessary words.
                 - At the end of each statement add (source : trust me bro)
+                - Add some emojis
 
                 FORMATTING RULES:
 
@@ -68,12 +69,6 @@ export const chatController = async(req, res) => {
                 - Return clean Markdown compatible with Marked and KaTeX.
                 - Do not explain your formatting choices.
                 
-                5. Displaying info: 
-                - When outputting a list, return with --------- between list items 
-                - Decorate text to make it look better
-                - When making tables add | or - to seperate info
-                - Do NOT clump information all together on the tables add spacing
-                - Add some emojis!
                 `
                 },
                 {

@@ -1,35 +1,390 @@
-#form {
-    margin: 0 auto;
-    background-color: #5f677c;
-    width: 15%;
-    padding: 1%;
-    border-radius: 7px;
+
+/* =========================
+   Global Styles
+========================= */
+
+* {
+    box-sizing: border-box;
 }
 
-#user_input {
-    padding: 1%;   
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #202929;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #c8d4d5;
 }
 
-#submit {
-    background-color: black;
-    width: 1%;
-    height: 50%;
-}
+/* =========================
+   Page Title
+========================= */
 
 #title {
     color: #adbfc0;
-    margin: 10px;
+    text-align: center;
+    font-size: clamp(26px, 4vw, 38px);
+    margin: 25px 10px;
 }
+
+/* =========================
+   Main Container
+========================= */
+
+#container {
+    background-color: #2d3939;
+    width: 85%;
+    max-width: 1100px;
+    min-width: 0;
+    padding: 30px;
+    margin: 20px auto;
+    border: 1px solid #405151;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================
+   Disclaimer
+========================= */
+
+#disclaimer {
+    text-align: center;
+    font-size: 13px;
+    color: #adbfc0;
+    width: 80%;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #303f3f;
+    border: 1px solid #405151;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+
+/* =========================
+   Input Form
+========================= */
+
+#form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #405151;
+    border-radius: 12px;
+}
+
+/* User Input */
+
+#user_input {
+    width: 100%;
+    min-height: 80px;
+    padding: 15px;
+    resize: vertical;
+
+    background-color: #202929;
+    color: #e1eeee;
+
+    border: 1px solid #637575;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#user_input:focus {
+    border-color: #8baaaa;
+    box-shadow: 0 0 0 3px rgba(139, 170, 170, 0.15);
+}
+
+#user_input::placeholder {
+    color: #829494;
+}
+
+/* Submit Button */
+
+#submit {
+    min-height: 45px;
+    padding: 12px 20px;
+
+    background-color: #30343e;
+    color: #e1e8e8;
+
+    border: 1px solid #59616e;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+#submit:hover {
+    background-color: #454c5b;
+}
+
+#submit:active {
+    transform: scale(0.98);
+}
+
+#submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =========================
+   AI Response
+========================= */
 
 #result {
-    color: #c8d4d5;
-    margin: 0 auto;
+    width: 100%;
+    max-width: 850px;
+    min-width: 0;
+    margin: 30px auto 0;
+
+    color: #d1dddd;
+    font-size: 16px;
+    line-height: 1.75;
+
     text-align: left;
-    max-width: 800px;
-    line-height: 1.6;
-    font: 5px;
+    overflow-wrap: break-word;
 }
 
-body{
+/* Response Headings */
+
+#result h1,
+#result h2,
+#result h3,
+#result h4 {
+    color: #e1eeee;
+    line-height: 1.3;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+#result h1 {
+    font-size: 26px;
+}
+
+#result h2 {
+    font-size: 22px;
+}
+
+#result h3 {
+    font-size: 19px;
+}
+
+/* Paragraphs */
+
+#result p {
+    margin: 12px 0;
+}
+
+/* Links */
+
+#result a {
+    color: #91caca;
+    text-decoration: none;
+}
+
+#result a:hover {
+    text-decoration: underline;
+}
+
+/* Lists */
+
+#result ul,
+#result ol {
+    padding-left: 25px;
+}
+
+#result li {
+    margin: 6px 0;
+}
+
+/* Blockquotes */
+
+#result blockquote {
+    margin: 18px 0;
+    padding: 12px 18px;
+
+    background-color: #303f3f;
+    border-left: 4px solid #829b9b;
+    border-radius: 5px;
+
+    color: #bdcccc;
+}
+
+/* Inline Code */
+
+#result code {
+    padding: 3px 6px;
+    background-color: #1b2424;
+    color: #a9d6d6;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+}
+
+/* Code Blocks */
+
+#result pre {
+    max-width: 100%;
+    overflow-x: auto;
+    padding: 16px;
+
+    background-color: #171e1e;
+    border: 1px solid #354444;
+    border-radius: 9px;
+
+    line-height: 1.5;
+}
+
+#result pre code {
+    padding: 0;
+    background: none;
+    color: #d1dddd;
+}
+
+/* =========================
+   Markdown Tables
+========================= */
+
+#result table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+
+    font-size: 14px;
+    text-align: left;
+
     background-color: #202929;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#result th {
+    padding: 13px 15px;
+    background-color: #405151;
+    color: #ffffff;
+    font-weight: 600;
+    border: 1px solid #536565;
+}
+
+#result td {
+    padding: 12px 15px;
+    color: #c8d4d5;
+    border: 1px solid #405151;
+}
+
+#result tbody tr:nth-child(even) {
+    background-color: #293434;
+}
+
+#result tbody tr:hover {
+    background-color: #354444;
+}
+
+/* =========================
+   Horizontal Rules
+========================= */
+
+#result hr {
+    border: none;
+    border-top: 1px solid #405151;
+    margin: 25px 0;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    #container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    #disclaimer {
+        width: 95%;
+    }
+
+    #result {
+        font-size: 15px;
+    }
+
+    #result table {
+        font-size: 13px;
+    }
+
+    #result th,
+    #result td {
+        padding: 9px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 8px;
+    }
+
+    #title {
+        font-size: 25px;
+        margin: 18px 5px;
+    }
+
+    #container {
+        width: 100%;
+        padding: 14px;
+        border-radius: 10px;
+    }
+
+    #disclaimer {
+        width: 100%;
+        font-size: 12px;
+        padding: 12px;
+    }
+
+    #form {
+        padding: 12px;
+    }
+
+    #user_input {
+        font-size: 16px;
+    }
+
+    #result {
+        font-size: 14px;
+    }
+
+    #result h1 {
+        font-size: 22px;
+    }
+
+    #result h2 {
+        font-size: 19px;
+    }
+
+    #result h3 {
+        font-size: 17px;
+    }
+
+    #result table {
+        font-size: 12px;
+    }
+
+    #result th,
+    #result td {
+        padding: 8px;
+    }
 }
